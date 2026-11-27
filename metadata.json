@@ -1,0 +1,8 @@
+{
+  "name": "Doceria da Mila — Confeitaria Boutique",
+  "description": "Doceria da Mila: bolos vulcão, bolos em fatia, brownies, combos, cookies e pizza brownies artesanais preparados com carinho.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
